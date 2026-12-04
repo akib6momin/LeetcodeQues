@@ -39,6 +39,7 @@ Contains All My Leetcode Questions
 | [2073-time-needed-to-buy-tickets](https://github.com/akib6momin/LeetcodeQues/tree/master/2073-time-needed-to-buy-tickets) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/akib6momin/LeetcodeQues/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/akib6momin/LeetcodeQues/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/akib6momin/LeetcodeQues/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/akib6momin/LeetcodeQues/tree/master/3364-minimum-positive-sum-subarray) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/akib6momin/LeetcodeQues/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Math
@@ -53,6 +54,7 @@ Contains All My Leetcode Questions
 | [1823-find-the-winner-of-the-circular-game](https://github.com/akib6momin/LeetcodeQues/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2409-count-days-spent-together](https://github.com/akib6momin/LeetcodeQues/tree/master/2409-count-days-spent-together) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/akib6momin/LeetcodeQues/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/akib6momin/LeetcodeQues/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/akib6momin/LeetcodeQues/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Recursion
 |  |
