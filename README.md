@@ -57,6 +57,7 @@ Contains All My Leetcode Questions
 | [2409-count-days-spent-together](https://github.com/akib6momin/LeetcodeQues/tree/master/2409-count-days-spent-together) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/akib6momin/LeetcodeQues/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/akib6momin/LeetcodeQues/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2652-sum-multiples](https://github.com/akib6momin/LeetcodeQues/tree/master/2652-sum-multiples) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/akib6momin/LeetcodeQues/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Recursion
 |  |
