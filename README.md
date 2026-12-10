@@ -84,6 +84,7 @@ Contains All My Leetcode Questions
 | [1704-determine-if-string-halves-are-alike](https://github.com/akib6momin/LeetcodeQues/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1816-truncate-sentence](https://github.com/akib6momin/LeetcodeQues/tree/master/1816-truncate-sentence) |
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/akib6momin/LeetcodeQues/tree/master/1880-check-if-word-equals-summation-of-two-words) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/akib6momin/LeetcodeQues/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/akib6momin/LeetcodeQues/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/akib6momin/LeetcodeQues/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/akib6momin/LeetcodeQues/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -178,6 +179,7 @@ Contains All My Leetcode Questions
 | [1512-number-of-good-pairs](https://github.com/akib6momin/LeetcodeQues/tree/master/1512-number-of-good-pairs) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/akib6momin/LeetcodeQues/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1748-sum-of-unique-elements](https://github.com/akib6momin/LeetcodeQues/tree/master/1748-sum-of-unique-elements) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/akib6momin/LeetcodeQues/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/akib6momin/LeetcodeQues/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/akib6momin/LeetcodeQues/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 ## Binary Lifting
@@ -217,6 +219,7 @@ Contains All My Leetcode Questions
 | [1512-number-of-good-pairs](https://github.com/akib6momin/LeetcodeQues/tree/master/1512-number-of-good-pairs) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/akib6momin/LeetcodeQues/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1748-sum-of-unique-elements](https://github.com/akib6momin/LeetcodeQues/tree/master/1748-sum-of-unique-elements) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/akib6momin/LeetcodeQues/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/akib6momin/LeetcodeQues/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 ## Matrix
 |  |
