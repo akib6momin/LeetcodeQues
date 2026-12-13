@@ -30,6 +30,7 @@ Contains All My Leetcode Questions
 | [1512-number-of-good-pairs](https://github.com/akib6momin/LeetcodeQues/tree/master/1512-number-of-good-pairs) |
 | [1572-matrix-diagonal-sum](https://github.com/akib6momin/LeetcodeQues/tree/master/1572-matrix-diagonal-sum) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/akib6momin/LeetcodeQues/tree/master/1578-minimum-time-to-make-rope-colorful) |
+| [1584-min-cost-to-connect-all-points](https://github.com/akib6momin/LeetcodeQues/tree/master/1584-min-cost-to-connect-all-points) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/akib6momin/LeetcodeQues/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/akib6momin/LeetcodeQues/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/akib6momin/LeetcodeQues/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
@@ -259,6 +260,7 @@ Contains All My Leetcode Questions
 | [0785-is-graph-bipartite](https://github.com/akib6momin/LeetcodeQues/tree/master/0785-is-graph-bipartite) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/akib6momin/LeetcodeQues/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/akib6momin/LeetcodeQues/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1584-min-cost-to-connect-all-points](https://github.com/akib6momin/LeetcodeQues/tree/master/1584-min-cost-to-connect-all-points) |
 ## Graph Theory
 |  |
 | ------- |
@@ -274,6 +276,7 @@ Contains All My Leetcode Questions
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/akib6momin/LeetcodeQues/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1192-critical-connections-in-a-network](https://github.com/akib6momin/LeetcodeQues/tree/master/1192-critical-connections-in-a-network) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/akib6momin/LeetcodeQues/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1584-min-cost-to-connect-all-points](https://github.com/akib6momin/LeetcodeQues/tree/master/1584-min-cost-to-connect-all-points) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/akib6momin/LeetcodeQues/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2360-longest-cycle-in-a-graph](https://github.com/akib6momin/LeetcodeQues/tree/master/2360-longest-cycle-in-a-graph) |
 ## Backtracking
@@ -346,4 +349,20 @@ Contains All My Leetcode Questions
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/akib6momin/LeetcodeQues/tree/master/1051-height-checker) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/akib6momin/LeetcodeQues/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/akib6momin/LeetcodeQues/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/akib6momin/LeetcodeQues/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/akib6momin/LeetcodeQues/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
