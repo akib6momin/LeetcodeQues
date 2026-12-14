@@ -84,6 +84,7 @@ Contains All My Leetcode Questions
 | [0127-word-ladder](https://github.com/akib6momin/LeetcodeQues/tree/master/0127-word-ladder) |
 | [0290-word-pattern](https://github.com/akib6momin/LeetcodeQues/tree/master/0290-word-pattern) |
 | [0721-accounts-merge](https://github.com/akib6momin/LeetcodeQues/tree/master/0721-accounts-merge) |
+| [1061-lexicographically-smallest-equivalent-string](https://github.com/akib6momin/LeetcodeQues/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/akib6momin/LeetcodeQues/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/akib6momin/LeetcodeQues/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/akib6momin/LeetcodeQues/tree/master/1704-determine-if-string-halves-are-alike) |
@@ -266,6 +267,7 @@ Contains All My Leetcode Questions
 | [0721-accounts-merge](https://github.com/akib6momin/LeetcodeQues/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/akib6momin/LeetcodeQues/tree/master/0785-is-graph-bipartite) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/akib6momin/LeetcodeQues/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [1061-lexicographically-smallest-equivalent-string](https://github.com/akib6momin/LeetcodeQues/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/akib6momin/LeetcodeQues/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1584-min-cost-to-connect-all-points](https://github.com/akib6momin/LeetcodeQues/tree/master/1584-min-cost-to-connect-all-points) |
 ## Graph Theory
