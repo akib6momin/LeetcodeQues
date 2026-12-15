@@ -137,6 +137,7 @@ Contains All My Leetcode Questions
 | [0684-redundant-connection](https://github.com/akib6momin/LeetcodeQues/tree/master/0684-redundant-connection) |
 | [0721-accounts-merge](https://github.com/akib6momin/LeetcodeQues/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/akib6momin/LeetcodeQues/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/akib6momin/LeetcodeQues/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/akib6momin/LeetcodeQues/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/akib6momin/LeetcodeQues/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/akib6momin/LeetcodeQues/tree/master/0802-find-eventual-safe-states) |
@@ -160,6 +161,7 @@ Contains All My Leetcode Questions
 | [0684-redundant-connection](https://github.com/akib6momin/LeetcodeQues/tree/master/0684-redundant-connection) |
 | [0721-accounts-merge](https://github.com/akib6momin/LeetcodeQues/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/akib6momin/LeetcodeQues/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/akib6momin/LeetcodeQues/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/akib6momin/LeetcodeQues/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/akib6momin/LeetcodeQues/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/akib6momin/LeetcodeQues/tree/master/0802-find-eventual-safe-states) |
@@ -223,6 +225,7 @@ Contains All My Leetcode Questions
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/akib6momin/LeetcodeQues/tree/master/0743-network-delay-time) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/akib6momin/LeetcodeQues/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Counting
 |  |
@@ -277,6 +280,7 @@ Contains All My Leetcode Questions
 | [0210-course-schedule-ii](https://github.com/akib6momin/LeetcodeQues/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/akib6momin/LeetcodeQues/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/akib6momin/LeetcodeQues/tree/master/0684-redundant-connection) |
+| [0743-network-delay-time](https://github.com/akib6momin/LeetcodeQues/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/akib6momin/LeetcodeQues/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/akib6momin/LeetcodeQues/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/akib6momin/LeetcodeQues/tree/master/0802-find-eventual-safe-states) |
@@ -374,4 +378,12 @@ Contains All My Leetcode Questions
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/akib6momin/LeetcodeQues/tree/master/1584-min-cost-to-connect-all-points) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/akib6momin/LeetcodeQues/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/akib6momin/LeetcodeQues/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
