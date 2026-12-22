@@ -17,6 +17,7 @@ Contains All My Leetcode Questions
 | [0721-accounts-merge](https://github.com/akib6momin/LeetcodeQues/tree/master/0721-accounts-merge) |
 | [0724-find-pivot-index](https://github.com/akib6momin/LeetcodeQues/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/akib6momin/LeetcodeQues/tree/master/0733-flood-fill) |
+| [0778-swim-in-rising-water](https://github.com/akib6momin/LeetcodeQues/tree/master/0778-swim-in-rising-water) |
 | [0909-snakes-and-ladders](https://github.com/akib6momin/LeetcodeQues/tree/master/0909-snakes-and-ladders) |
 | [0941-valid-mountain-array](https://github.com/akib6momin/LeetcodeQues/tree/master/0941-valid-mountain-array) |
 | [0994-rotting-oranges](https://github.com/akib6momin/LeetcodeQues/tree/master/0994-rotting-oranges) |
@@ -144,6 +145,7 @@ Contains All My Leetcode Questions
 | [0721-accounts-merge](https://github.com/akib6momin/LeetcodeQues/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/akib6momin/LeetcodeQues/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/akib6momin/LeetcodeQues/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/akib6momin/LeetcodeQues/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/akib6momin/LeetcodeQues/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/akib6momin/LeetcodeQues/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/akib6momin/LeetcodeQues/tree/master/0797-all-paths-from-source-to-target) |
@@ -170,6 +172,7 @@ Contains All My Leetcode Questions
 | [0721-accounts-merge](https://github.com/akib6momin/LeetcodeQues/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/akib6momin/LeetcodeQues/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/akib6momin/LeetcodeQues/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/akib6momin/LeetcodeQues/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/akib6momin/LeetcodeQues/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/akib6momin/LeetcodeQues/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/akib6momin/LeetcodeQues/tree/master/0797-all-paths-from-source-to-target) |
@@ -221,6 +224,7 @@ Contains All My Leetcode Questions
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/akib6momin/LeetcodeQues/tree/master/0410-split-array-largest-sum) |
 | [0450-delete-node-in-a-bst](https://github.com/akib6momin/LeetcodeQues/tree/master/0450-delete-node-in-a-bst) |
+| [0778-swim-in-rising-water](https://github.com/akib6momin/LeetcodeQues/tree/master/0778-swim-in-rising-water) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/akib6momin/LeetcodeQues/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1631-path-with-minimum-effort](https://github.com/akib6momin/LeetcodeQues/tree/master/1631-path-with-minimum-effort) |
 ## Sorting
@@ -237,6 +241,7 @@ Contains All My Leetcode Questions
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/akib6momin/LeetcodeQues/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/akib6momin/LeetcodeQues/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/akib6momin/LeetcodeQues/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/akib6momin/LeetcodeQues/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1631-path-with-minimum-effort](https://github.com/akib6momin/LeetcodeQues/tree/master/1631-path-with-minimum-effort) |
@@ -255,6 +260,7 @@ Contains All My Leetcode Questions
 | [0200-number-of-islands](https://github.com/akib6momin/LeetcodeQues/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/akib6momin/LeetcodeQues/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/akib6momin/LeetcodeQues/tree/master/0733-flood-fill) |
+| [0778-swim-in-rising-water](https://github.com/akib6momin/LeetcodeQues/tree/master/0778-swim-in-rising-water) |
 | [0909-snakes-and-ladders](https://github.com/akib6momin/LeetcodeQues/tree/master/0909-snakes-and-ladders) |
 | [0994-rotting-oranges](https://github.com/akib6momin/LeetcodeQues/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/akib6momin/LeetcodeQues/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -282,6 +288,7 @@ Contains All My Leetcode Questions
 | [0547-number-of-provinces](https://github.com/akib6momin/LeetcodeQues/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/akib6momin/LeetcodeQues/tree/master/0684-redundant-connection) |
 | [0721-accounts-merge](https://github.com/akib6momin/LeetcodeQues/tree/master/0721-accounts-merge) |
+| [0778-swim-in-rising-water](https://github.com/akib6momin/LeetcodeQues/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/akib6momin/LeetcodeQues/tree/master/0785-is-graph-bipartite) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/akib6momin/LeetcodeQues/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/akib6momin/LeetcodeQues/tree/master/1061-lexicographically-smallest-equivalent-string) |
@@ -403,9 +410,14 @@ Contains All My Leetcode Questions
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/akib6momin/LeetcodeQues/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/akib6momin/LeetcodeQues/tree/master/0778-swim-in-rising-water) |
 | [1631-path-with-minimum-effort](https://github.com/akib6momin/LeetcodeQues/tree/master/1631-path-with-minimum-effort) |
 ## String Matching
 |  |
 | ------- |
 | [2185-counting-words-with-a-given-prefix](https://github.com/akib6momin/LeetcodeQues/tree/master/2185-counting-words-with-a-given-prefix) |
+## Minimax
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/akib6momin/LeetcodeQues/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
