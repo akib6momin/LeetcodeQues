@@ -33,6 +33,7 @@ Contains All My Leetcode Questions
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/akib6momin/LeetcodeQues/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1584-min-cost-to-connect-all-points](https://github.com/akib6momin/LeetcodeQues/tree/master/1584-min-cost-to-connect-all-points) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/akib6momin/LeetcodeQues/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1631-path-with-minimum-effort](https://github.com/akib6momin/LeetcodeQues/tree/master/1631-path-with-minimum-effort) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/akib6momin/LeetcodeQues/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/akib6momin/LeetcodeQues/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1732-find-the-highest-altitude](https://github.com/akib6momin/LeetcodeQues/tree/master/1732-find-the-highest-altitude) |
@@ -152,6 +153,7 @@ Contains All My Leetcode Questions
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/akib6momin/LeetcodeQues/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1192-critical-connections-in-a-network](https://github.com/akib6momin/LeetcodeQues/tree/master/1192-critical-connections-in-a-network) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/akib6momin/LeetcodeQues/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1631-path-with-minimum-effort](https://github.com/akib6momin/LeetcodeQues/tree/master/1631-path-with-minimum-effort) |
 | [2360-longest-cycle-in-a-graph](https://github.com/akib6momin/LeetcodeQues/tree/master/2360-longest-cycle-in-a-graph) |
 ## Breadth-First Search
 |  |
@@ -179,6 +181,7 @@ Contains All My Leetcode Questions
 | [0994-rotting-oranges](https://github.com/akib6momin/LeetcodeQues/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/akib6momin/LeetcodeQues/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/akib6momin/LeetcodeQues/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1631-path-with-minimum-effort](https://github.com/akib6momin/LeetcodeQues/tree/master/1631-path-with-minimum-effort) |
 | [2360-longest-cycle-in-a-graph](https://github.com/akib6momin/LeetcodeQues/tree/master/2360-longest-cycle-in-a-graph) |
 ## Binary Tree
 |  |
@@ -219,6 +222,7 @@ Contains All My Leetcode Questions
 | [0410-split-array-largest-sum](https://github.com/akib6momin/LeetcodeQues/tree/master/0410-split-array-largest-sum) |
 | [0450-delete-node-in-a-bst](https://github.com/akib6momin/LeetcodeQues/tree/master/0450-delete-node-in-a-bst) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/akib6momin/LeetcodeQues/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1631-path-with-minimum-effort](https://github.com/akib6momin/LeetcodeQues/tree/master/1631-path-with-minimum-effort) |
 ## Sorting
 |  |
 | ------- |
@@ -235,6 +239,7 @@ Contains All My Leetcode Questions
 | [0743-network-delay-time](https://github.com/akib6momin/LeetcodeQues/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/akib6momin/LeetcodeQues/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/akib6momin/LeetcodeQues/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1631-path-with-minimum-effort](https://github.com/akib6momin/LeetcodeQues/tree/master/1631-path-with-minimum-effort) |
 ## Counting
 |  |
 | ------- |
@@ -254,6 +259,7 @@ Contains All My Leetcode Questions
 | [0994-rotting-oranges](https://github.com/akib6momin/LeetcodeQues/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/akib6momin/LeetcodeQues/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/akib6momin/LeetcodeQues/tree/master/1572-matrix-diagonal-sum) |
+| [1631-path-with-minimum-effort](https://github.com/akib6momin/LeetcodeQues/tree/master/1631-path-with-minimum-effort) |
 ## Greedy
 |  |
 | ------- |
@@ -281,6 +287,7 @@ Contains All My Leetcode Questions
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/akib6momin/LeetcodeQues/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/akib6momin/LeetcodeQues/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1584-min-cost-to-connect-all-points](https://github.com/akib6momin/LeetcodeQues/tree/master/1584-min-cost-to-connect-all-points) |
+| [1631-path-with-minimum-effort](https://github.com/akib6momin/LeetcodeQues/tree/master/1631-path-with-minimum-effort) |
 ## Graph Theory
 |  |
 | ------- |
@@ -396,6 +403,7 @@ Contains All My Leetcode Questions
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/akib6momin/LeetcodeQues/tree/master/0743-network-delay-time) |
+| [1631-path-with-minimum-effort](https://github.com/akib6momin/LeetcodeQues/tree/master/1631-path-with-minimum-effort) |
 ## String Matching
 |  |
 | ------- |
