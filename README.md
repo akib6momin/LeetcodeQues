@@ -103,6 +103,7 @@ Contains All My Leetcode Questions
 | [2185-counting-words-with-a-given-prefix](https://github.com/akib6momin/LeetcodeQues/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/akib6momin/LeetcodeQues/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/akib6momin/LeetcodeQues/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
+| [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/akib6momin/LeetcodeQues/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2409-count-days-spent-together](https://github.com/akib6momin/LeetcodeQues/tree/master/2409-count-days-spent-together) |
 ## Two Pointers
 |  |
@@ -377,6 +378,7 @@ Contains All My Leetcode Questions
 ## Sliding Window
 |  |
 | ------- |
+| [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/akib6momin/LeetcodeQues/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3364-minimum-positive-sum-subarray](https://github.com/akib6momin/LeetcodeQues/tree/master/3364-minimum-positive-sum-subarray) |
 ## Counting Sort
 |  |
