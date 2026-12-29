@@ -68,6 +68,7 @@ Contains All My Leetcode Questions
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/akib6momin/LeetcodeQues/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/akib6momin/LeetcodeQues/tree/master/2652-sum-multiples) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/akib6momin/LeetcodeQues/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/akib6momin/LeetcodeQues/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -85,6 +86,7 @@ Contains All My Leetcode Questions
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/akib6momin/LeetcodeQues/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2073-time-needed-to-buy-tickets](https://github.com/akib6momin/LeetcodeQues/tree/master/2073-time-needed-to-buy-tickets) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/akib6momin/LeetcodeQues/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/akib6momin/LeetcodeQues/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -109,6 +111,7 @@ Contains All My Leetcode Questions
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/akib6momin/LeetcodeQues/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/akib6momin/LeetcodeQues/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2409-count-days-spent-together](https://github.com/akib6momin/LeetcodeQues/tree/master/2409-count-days-spent-together) |
+| [3894-traffic-signal-color](https://github.com/akib6momin/LeetcodeQues/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
