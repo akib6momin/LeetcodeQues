@@ -140,6 +140,7 @@ Contains All My Leetcode Questions
 | ------- |
 | [0450-delete-node-in-a-bst](https://github.com/akib6momin/LeetcodeQues/tree/master/0450-delete-node-in-a-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/akib6momin/LeetcodeQues/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/akib6momin/LeetcodeQues/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 ## Depth-First Search
 |  |
@@ -200,6 +201,7 @@ Contains All My Leetcode Questions
 | ------- |
 | [0450-delete-node-in-a-bst](https://github.com/akib6momin/LeetcodeQues/tree/master/0450-delete-node-in-a-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/akib6momin/LeetcodeQues/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/akib6momin/LeetcodeQues/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 ## Hash Table
 |  |
@@ -235,6 +237,7 @@ Contains All My Leetcode Questions
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/akib6momin/LeetcodeQues/tree/master/0410-split-array-largest-sum) |
 | [0450-delete-node-in-a-bst](https://github.com/akib6momin/LeetcodeQues/tree/master/0450-delete-node-in-a-bst) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0778-swim-in-rising-water](https://github.com/akib6momin/LeetcodeQues/tree/master/0778-swim-in-rising-water) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/akib6momin/LeetcodeQues/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1631-path-with-minimum-effort](https://github.com/akib6momin/LeetcodeQues/tree/master/1631-path-with-minimum-effort) |
@@ -255,6 +258,7 @@ Contains All My Leetcode Questions
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/akib6momin/LeetcodeQues/tree/master/0215-kth-largest-element-in-an-array) |
 | [0692-top-k-frequent-words](https://github.com/akib6momin/LeetcodeQues/tree/master/0692-top-k-frequent-words) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0743-network-delay-time](https://github.com/akib6momin/LeetcodeQues/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/akib6momin/LeetcodeQues/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/akib6momin/LeetcodeQues/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -464,4 +468,12 @@ Contains All My Leetcode Questions
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/akib6momin/LeetcodeQues/tree/master/0692-top-k-frequent-words) |
+## Design
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0703-kth-largest-element-in-a-stream) |
+## Data Stream
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0703-kth-largest-element-in-a-stream) |
 <!---LeetCode Topics End-->
