@@ -116,6 +116,7 @@ Contains All My Leetcode Questions
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/akib6momin/LeetcodeQues/tree/master/0042-trapping-rain-water) |
+| [0295-find-median-from-data-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0295-find-median-from-data-stream) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/akib6momin/LeetcodeQues/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Dynamic Programming
 |  |
@@ -245,6 +246,7 @@ Contains All My Leetcode Questions
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/akib6momin/LeetcodeQues/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0295-find-median-from-data-stream) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/akib6momin/LeetcodeQues/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0692-top-k-frequent-words](https://github.com/akib6momin/LeetcodeQues/tree/master/0692-top-k-frequent-words) |
 | [0721-accounts-merge](https://github.com/akib6momin/LeetcodeQues/tree/master/0721-accounts-merge) |
@@ -257,6 +259,7 @@ Contains All My Leetcode Questions
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/akib6momin/LeetcodeQues/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0295-find-median-from-data-stream) |
 | [0692-top-k-frequent-words](https://github.com/akib6momin/LeetcodeQues/tree/master/0692-top-k-frequent-words) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0743-network-delay-time](https://github.com/akib6momin/LeetcodeQues/tree/master/0743-network-delay-time) |
@@ -471,9 +474,11 @@ Contains All My Leetcode Questions
 ## Design
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Data Stream
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0703-kth-largest-element-in-a-stream) |
 <!---LeetCode Topics End-->
