@@ -10,6 +10,7 @@ Contains All My Leetcode Questions
 | [0130-surrounded-regions](https://github.com/akib6momin/LeetcodeQues/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/akib6momin/LeetcodeQues/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/akib6momin/LeetcodeQues/tree/master/0215-kth-largest-element-in-an-array) |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/akib6momin/LeetcodeQues/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0410-split-array-largest-sum](https://github.com/akib6momin/LeetcodeQues/tree/master/0410-split-array-largest-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/akib6momin/LeetcodeQues/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/akib6momin/LeetcodeQues/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -260,6 +261,7 @@ Contains All My Leetcode Questions
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/akib6momin/LeetcodeQues/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0295-find-median-from-data-stream) |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/akib6momin/LeetcodeQues/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0692-top-k-frequent-words](https://github.com/akib6momin/LeetcodeQues/tree/master/0692-top-k-frequent-words) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0743-network-delay-time](https://github.com/akib6momin/LeetcodeQues/tree/master/0743-network-delay-time) |
