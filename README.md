@@ -16,6 +16,7 @@ Contains All My Leetcode Questions
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/akib6momin/LeetcodeQues/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0542-01-matrix](https://github.com/akib6momin/LeetcodeQues/tree/master/0542-01-matrix) |
 | [0605-can-place-flowers](https://github.com/akib6momin/LeetcodeQues/tree/master/0605-can-place-flowers) |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/akib6momin/LeetcodeQues/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0692-top-k-frequent-words](https://github.com/akib6momin/LeetcodeQues/tree/master/0692-top-k-frequent-words) |
 | [0721-accounts-merge](https://github.com/akib6momin/LeetcodeQues/tree/master/0721-accounts-merge) |
 | [0724-find-pivot-index](https://github.com/akib6momin/LeetcodeQues/tree/master/0724-find-pivot-index) |
@@ -211,6 +212,7 @@ Contains All My Leetcode Questions
 | ------- |
 | [0127-word-ladder](https://github.com/akib6momin/LeetcodeQues/tree/master/0127-word-ladder) |
 | [0290-word-pattern](https://github.com/akib6momin/LeetcodeQues/tree/master/0290-word-pattern) |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/akib6momin/LeetcodeQues/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0692-top-k-frequent-words](https://github.com/akib6momin/LeetcodeQues/tree/master/0692-top-k-frequent-words) |
 | [0721-accounts-merge](https://github.com/akib6momin/LeetcodeQues/tree/master/0721-accounts-merge) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/akib6momin/LeetcodeQues/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
@@ -251,6 +253,7 @@ Contains All My Leetcode Questions
 | [0215-kth-largest-element-in-an-array](https://github.com/akib6momin/LeetcodeQues/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0295-find-median-from-data-stream) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/akib6momin/LeetcodeQues/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/akib6momin/LeetcodeQues/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0692-top-k-frequent-words](https://github.com/akib6momin/LeetcodeQues/tree/master/0692-top-k-frequent-words) |
 | [0721-accounts-merge](https://github.com/akib6momin/LeetcodeQues/tree/master/0721-accounts-merge) |
 | [1051-height-checker](https://github.com/akib6momin/LeetcodeQues/tree/master/1051-height-checker) |
@@ -264,6 +267,7 @@ Contains All My Leetcode Questions
 | [0215-kth-largest-element-in-an-array](https://github.com/akib6momin/LeetcodeQues/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0295-find-median-from-data-stream) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/akib6momin/LeetcodeQues/tree/master/0373-find-k-pairs-with-smallest-sums) |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/akib6momin/LeetcodeQues/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0692-top-k-frequent-words](https://github.com/akib6momin/LeetcodeQues/tree/master/0692-top-k-frequent-words) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/akib6momin/LeetcodeQues/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0743-network-delay-time](https://github.com/akib6momin/LeetcodeQues/tree/master/0743-network-delay-time) |
@@ -298,6 +302,7 @@ Contains All My Leetcode Questions
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/akib6momin/LeetcodeQues/tree/master/0410-split-array-largest-sum) |
 | [0605-can-place-flowers](https://github.com/akib6momin/LeetcodeQues/tree/master/0605-can-place-flowers) |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/akib6momin/LeetcodeQues/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/akib6momin/LeetcodeQues/tree/master/1578-minimum-time-to-make-rope-colorful) |
 ## Prefix Sum
 |  |
@@ -403,6 +408,7 @@ Contains All My Leetcode Questions
 ## Sliding Window
 |  |
 | ------- |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/akib6momin/LeetcodeQues/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/akib6momin/LeetcodeQues/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3364-minimum-positive-sum-subarray](https://github.com/akib6momin/LeetcodeQues/tree/master/3364-minimum-positive-sum-subarray) |
 ## Counting Sort
