@@ -99,6 +99,7 @@ Contains All My Leetcode Questions
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/akib6momin/LeetcodeQues/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/akib6momin/LeetcodeQues/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/akib6momin/LeetcodeQues/tree/master/1704-determine-if-string-halves-are-alike) |
+| [1796-second-largest-digit-in-a-string](https://github.com/akib6momin/LeetcodeQues/tree/master/1796-second-largest-digit-in-a-string) |
 | [1816-truncate-sentence](https://github.com/akib6momin/LeetcodeQues/tree/master/1816-truncate-sentence) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/akib6momin/LeetcodeQues/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/akib6momin/LeetcodeQues/tree/master/1880-check-if-word-equals-summation-of-two-words) |
@@ -218,6 +219,7 @@ Contains All My Leetcode Questions
 | [1512-number-of-good-pairs](https://github.com/akib6momin/LeetcodeQues/tree/master/1512-number-of-good-pairs) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/akib6momin/LeetcodeQues/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1748-sum-of-unique-elements](https://github.com/akib6momin/LeetcodeQues/tree/master/1748-sum-of-unique-elements) |
+| [1796-second-largest-digit-in-a-string](https://github.com/akib6momin/LeetcodeQues/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/akib6momin/LeetcodeQues/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/akib6momin/LeetcodeQues/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/akib6momin/LeetcodeQues/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
